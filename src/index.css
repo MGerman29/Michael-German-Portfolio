@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --bg-main: #050a19;
+  --bg-secondary: #080e20;
+  --text-main: #ffffff;
+  --text-soft: rgba(255, 255, 255, 0.8);
+  --text-muted: rgba(255, 255, 255, 0.65);
+  --accent: #00bfff;
+  --accent-soft: rgba(0, 191, 255, 0.14);
+  --border-soft: rgba(255, 255, 255, 0.12);
+  --shadow-soft: 0 0 24px rgba(0, 191, 255, 0.08);
+  --container-width: 1120px;
+  --section-padding: 6rem 1.5rem;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --transition: 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+p {
+  line-height: 1.7;
+}
+
+p::selection {
+  background: rgba(0, 191, 255, 0.28);
+  color: #ffffff;
+}
+
+.section {
+  padding: var(--section-padding);
+  scroll-margin-top: 95px;
+}
+
+.section__title {
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: center;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 5rem 1.2rem;
+  }
+}

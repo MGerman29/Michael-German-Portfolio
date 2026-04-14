@@ -1,0 +1,78 @@
+.contact {
+  background: linear-gradient(
+    180deg,
+    rgba(5, 10, 25, 1) 0%,
+    rgba(8, 14, 32, 0.98) 100%
+  );
+}
+
+.contact__container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact__header {
+  max-width: 760px;
+  margin: 0 auto 3rem;
+}
+
+.contact__text {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.contact__text--highlight {
+  color: #ffffff;
+}
+
+.contact__links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.contact__card {
+  padding: 1.5rem 1rem;
+  border-radius: 22px;
+  text-decoration: none;
+  color: #ffffff;
+  border: 1px solid rgba(0, 191, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 24px rgba(0, 191, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    color 0.3s ease;
+}
+
+.contact__card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 191, 255, 0.35);
+  box-shadow: 0 0 28px rgba(0, 191, 255, 0.12);
+  color: #00bfff;
+}
+
+.contact__icon {
+  font-size: 1.6rem;
+}
+
+.contact__card span {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .contact__links {
+    grid-template-columns: 1fr;
+  }
+}
