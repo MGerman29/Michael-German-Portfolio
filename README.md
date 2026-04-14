@@ -4,7 +4,7 @@ Portfolio personal desarrollado con React y Vite, enfocado en mostrar proyectos,
 
 ## 🌐 Ver aplicación online
 
-👉 https://TU-LINK-DE-VERCEL.vercel.app/
+👉 https://michael-german-portfolio.vercel.app/
 
 ---
 
